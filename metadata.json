@@ -1,0 +1,6 @@
+{
+  "name": "PixelNest",
+  "description": "PixelNest — Full Stack Web Development. Websites that help your business grow online.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,801 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PixelNest — Full Stack Web Development</title>
+    <meta
+      name="description"
+      content="PixelNest is a startup team of two web developers with 1.5 years of hands-on experience building modern, responsive, and user-friendly websites that help your business grow online."
+    />
+    <meta property="og:title" content="PixelNest — Full Stack Web Development" />
+    <meta
+      property="og:description"
+      content="Websites that help your business grow online. Full stack web development by Mani and Harish."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#hero" class="brand-wordmark" aria-label="PixelNest home">PixelNest</a>
+
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <a href="#about" class="nav-link">About</a>
+          <a href="#services" class="nav-link">Services</a>
+          <a href="#work" class="nav-link">Our Work</a>
+          <a href="#packages" class="nav-link">Packages</a>
+          <a href="#terms" class="nav-link">Terms</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#contact" class="btn btn-primary btn-header">Contact Us</a>
+          <button
+            type="button"
+            class="mobile-menu-toggle"
+            id="mobile-menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+          >
+            <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="3" y1="7" x2="21" y2="7" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="17" x2="21" y2="17" />
+            </svg>
+            <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="6" y1="6" x2="18" y2="18" />
+              <line x1="18" y1="6" x2="6" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="scroll-progress-track" aria-hidden="true">
+        <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+      </div>
+
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+        <div class="container mobile-nav-inner">
+          <a href="#about" class="mobile-nav-link">About Us</a>
+          <a href="#services" class="mobile-nav-link">Services</a>
+          <a href="#tech-stack" class="mobile-nav-link">Technology Stack</a>
+          <a href="#work" class="mobile-nav-link">Our Work</a>
+          <a href="#packages" class="mobile-nav-link">Website Packages</a>
+          <a href="#addons" class="mobile-nav-link">Additional Services</a>
+          <a href="#terms" class="mobile-nav-link">Payment Terms &amp; Support</a>
+          <a href="#contact" class="btn btn-primary mobile-nav-cta">Let&rsquo;s Build Your Website</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- 1. Hero -->
+      <section class="section hero-section" id="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy hero-enter">
+            <p class="eyebrow">Full Stack Web Development &middot; PixelNest</p>
+            <h1 class="hero-title">Websites that help your business grow online.</h1>
+            <p class="hero-lead">
+              We are a startup team of two web developers with 1.5 years of hands-on experience.
+              We build modern, responsive and user-friendly websites, with a focus on quality
+              work, creative solutions and reliable support.
+            </p>
+            <div class="hero-actions">
+              <a href="#packages" class="btn btn-primary">View Packages</a>
+              <a href="#work" class="btn-text">
+                See Our Work
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual hero-enter hero-enter-delayed" aria-hidden="true">
+            <div class="hero-frame">
+              <svg class="hero-svg" viewBox="0 0 540 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Responsive desktop and mobile website preview">
+                <rect x="1" y="1" width="538" height="418" rx="14" fill="#FFFFFF" stroke="#E4E4F0" stroke-width="1.5" />
+                <line x1="1" y1="44" x2="539" y2="44" stroke="#EAEAF4" stroke-width="1.5" />
+                <circle cx="24" cy="22" r="4.5" fill="#D9D9E8" />
+                <circle cx="40" cy="22" r="4.5" fill="#D9D9E8" />
+                <circle cx="56" cy="22" r="4.5" fill="#D9D9E8" />
+                <rect x="180" y="14" width="180" height="16" rx="4" fill="#F5F5FA" />
+
+                <!-- Desktop layout preview -->
+                <rect x="36" y="76" width="118" height="10" rx="3" fill="#5B3DF5" fill-opacity="0.22" />
+                <rect x="36" y="100" width="248" height="22" rx="4" fill="#14142B" />
+                <rect x="36" y="132" width="198" height="22" rx="4" fill="#14142B" fill-opacity="0.86" />
+                <rect x="36" y="168" width="224" height="9" rx="3" fill="#9E9EB8" fill-opacity="0.45" />
+                <rect x="36" y="185" width="186" height="9" rx="3" fill="#9E9EB8" fill-opacity="0.35" />
+                <rect x="36" y="214" width="112" height="34" rx="7" fill="#5B3DF5" />
+
+                <!-- Cards grid -->
+                <rect x="36" y="276" width="144" height="108" rx="10" fill="#F7F7FB" stroke="#E6E6F2" stroke-width="1.2" />
+                <rect x="52" y="294" width="44" height="8" rx="3" fill="#5B3DF5" fill-opacity="0.35" />
+                <rect x="52" y="314" width="96" height="10" rx="3" fill="#14142B" fill-opacity="0.8" />
+                <rect x="52" y="334" width="108" height="7" rx="3" fill="#9E9EB8" fill-opacity="0.45" />
+                <rect x="52" y="348" width="84" height="7" rx="3" fill="#9E9EB8" fill-opacity="0.35" />
+
+                <rect x="196" y="276" width="144" height="108" rx="10" fill="#F4F1FF" stroke="#5B3DF5" stroke-width="1.5" />
+                <rect x="212" y="294" width="58" height="8" rx="3" fill="#5B3DF5" />
+                <rect x="212" y="314" width="96" height="10" rx="3" fill="#14142B" />
+                <rect x="212" y="334" width="106" height="7" rx="3" fill="#5B3DF5" fill-opacity="0.45" />
+                <rect x="212" y="348" width="86" height="7" rx="3" fill="#5B3DF5" fill-opacity="0.32" />
+
+                <!-- Mobile viewport preview with gentle float -->
+                <g class="hero-phone-float">
+                  <rect x="364" y="88" width="142" height="296" rx="16" fill="#FFFFFF" stroke="#14142B" stroke-width="1.8" />
+                  <rect x="415" y="102" width="40" height="5" rx="2.5" fill="#D9D9E8" />
+                  <rect x="382" y="126" width="60" height="8" rx="3" fill="#5B3DF5" fill-opacity="0.28" />
+                  <rect x="382" y="144" width="104" height="14" rx="3" fill="#14142B" />
+                  <rect x="382" y="164" width="82" height="14" rx="3" fill="#14142B" fill-opacity="0.85" />
+                  <rect x="382" y="190" width="106" height="7" rx="3" fill="#9E9EB8" fill-opacity="0.45" />
+                  <rect x="382" y="204" width="90" height="7" rx="3" fill="#9E9EB8" fill-opacity="0.35" />
+                  <rect x="382" y="226" width="106" height="28" rx="6" fill="#5B3DF5" />
+                  <rect x="382" y="270" width="106" height="44" rx="8" fill="#F7F7FB" stroke="#E6E6F2" stroke-width="1.2" />
+                  <rect x="394" y="284" width="54" height="7" rx="3" fill="#14142B" fill-opacity="0.7" />
+                  <rect x="394" y="297" width="76" height="6" rx="3" fill="#9E9EB8" fill-opacity="0.4" />
+                  <rect x="382" y="324" width="106" height="44" rx="8" fill="#F4F1FF" stroke="#5B3DF5" stroke-width="1.2" />
+                  <rect x="394" y="338" width="62" height="7" rx="3" fill="#5B3DF5" />
+                  <rect x="394" y="351" width="72" height="6" rx="3" fill="#5B3DF5" fill-opacity="0.4" />
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. About -->
+      <section class="section section-tinted" id="about">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-index">01 &middot; About Us</p>
+            <h2 class="section-title">Two web developers with 1.5 years of hands-on experience.</h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-statement reveal">
+              <p>
+                We are a startup team of two web developers with 1.5 years of hands-on experience.
+                We build modern, responsive and user-friendly websites, with a focus on quality
+                work, creative solutions and reliable support.
+              </p>
+            </div>
+
+            <div class="founders-list reveal" style="--reveal-delay: 80ms">
+              <article class="founder-row">
+                <h3 class="founder-name">Mani</h3>
+                <p class="founder-role">PixelNest &middot; Full Stack Web Development</p>
+                <p class="founder-note">mkbalaji150@gmail.com &middot; +91 93856 34008</p>
+              </article>
+
+              <article class="founder-row">
+                <h3 class="founder-name">Harish</h3>
+                <p class="founder-role">PixelNest &middot; Full Stack Web Development</p>
+                <p class="founder-note">harishmugunthann@gmail.com &middot; +91 63693 19087</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Services -->
+      <section class="section" id="services">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-index">02 &middot; Services</p>
+            <h2 class="section-title">Full stack web development services.</h2>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card reveal" style="--reveal-delay: 0ms">
+              <p class="service-num">01.</p>
+              <h3 class="service-title">Landing pages</h3>
+              <p class="service-desc">Attractive pages focused on conversions.</p>
+            </article>
+
+            <article class="service-card reveal" style="--reveal-delay: 50ms">
+              <p class="service-num">02.</p>
+              <h3 class="service-title">Business websites</h3>
+              <p class="service-desc">For startups, small businesses and companies.</p>
+            </article>
+
+            <article class="service-card reveal" style="--reveal-delay: 100ms">
+              <p class="service-num">03.</p>
+              <h3 class="service-title">WordPress</h3>
+              <p class="service-desc">Custom websites, themes, plugins and Elementor.</p>
+            </article>
+
+            <article class="service-card reveal" style="--reveal-delay: 0ms">
+              <p class="service-num">04.</p>
+              <h3 class="service-title">E-commerce</h3>
+              <p class="service-desc">Product management, cart and payment gateway.</p>
+            </article>
+
+            <article class="service-card reveal" style="--reveal-delay: 50ms">
+              <p class="service-num">05.</p>
+              <h3 class="service-title">Frontend</h3>
+              <p class="service-desc">Responsive, interactive interfaces for all devices.</p>
+            </article>
+
+            <article class="service-card reveal" style="--reveal-delay: 100ms">
+              <p class="service-num">06.</p>
+              <h3 class="service-title">Backend and Python</h3>
+              <p class="service-desc">Databases and APIs with Node.js, PHP, Django, Flask.</p>
+            </article>
+
+            <article class="service-card reveal" style="--reveal-delay: 0ms">
+              <p class="service-num">07.</p>
+              <h3 class="service-title">Web applications</h3>
+              <p class="service-desc">Custom, dynamic and scalable solutions.</p>
+            </article>
+
+            <article class="service-card reveal" style="--reveal-delay: 50ms">
+              <p class="service-num">08.</p>
+              <h3 class="service-title">Redesign</h3>
+              <p class="service-desc">Better design, function and user experience.</p>
+            </article>
+
+            <article class="service-card reveal" style="--reveal-delay: 100ms">
+              <p class="service-num">09.</p>
+              <h3 class="service-title">Maintenance</h3>
+              <p class="service-desc">Bug fixes, security updates and speed.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Tech Stack -->
+      <section class="section section-tinted" id="tech-stack">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-index">03 &middot; Technology Stack</p>
+            <h2 class="section-title">Technologies we work with.</h2>
+          </div>
+
+          <div class="stack-ledger reveal">
+            <div class="stack-row">
+              <h3 class="stack-category">Languages</h3>
+              <p class="stack-items">
+                <span>HTML5</span>
+                <span class="sep" aria-hidden="true">&middot;</span>
+                <span>CSS3</span>
+                <span class="sep" aria-hidden="true">&middot;</span>
+                <span>JavaScript</span>
+                <span class="sep" aria-hidden="true">&middot;</span>
+                <span>PHP</span>
+                <span class="sep" aria-hidden="true">&middot;</span>
+                <span>Python</span>
+              </p>
+            </div>
+
+            <div class="stack-row">
+              <h3 class="stack-category">Frontend</h3>
+              <p class="stack-items">
+                <span>React.js</span>
+                <span class="sep" aria-hidden="true">&middot;</span>
+                <span>Next.js</span>
+                <span class="sep" aria-hidden="true">&middot;</span>
+                <span>Tailwind CSS</span>
+                <span class="sep" aria-hidden="true">&middot;</span>
+                <span>Bootstrap</span>
+              </p>
+            </div>
+
+            <div class="stack-row">
+              <h3 class="stack-category">Backend</h3>
+              <p class="stack-items">
+                <span>Node.js</span>
+                <span class="sep" aria-hidden="true">&middot;</span>
+                <span>Django</span>
+                <span class="sep" aria-hidden="true">&middot;</span>
+                <span>Flask</span>
+                <span class="sep" aria-hidden="true">&middot;</span>
+                <span>REST APIs</span>
+              </p>
+            </div>
+
+            <div class="stack-row">
+              <h3 class="stack-category">WordPress</h3>
+              <p class="stack-items">
+                <span>Themes</span>
+                <span class="sep" aria-hidden="true">&middot;</span>
+                <span>Plugins</span>
+                <span class="sep" aria-hidden="true">&middot;</span>
+                <span>Elementor</span>
+                <span class="sep" aria-hidden="true">&middot;</span>
+                <span>Custom widgets</span>
+              </p>
+            </div>
+
+            <div class="stack-row">
+              <h3 class="stack-category">Database</h3>
+              <p class="stack-items">
+                <span>MySQL</span>
+              </p>
+            </div>
+
+            <div class="stack-row">
+              <h3 class="stack-category">Tools and hosting</h3>
+              <p class="stack-items">
+                <span>Git</span>
+                <span class="sep" aria-hidden="true">&middot;</span>
+                <span>GitHub</span>
+                <span class="sep" aria-hidden="true">&middot;</span>
+                <span>Deployment</span>
+                <span class="sep" aria-hidden="true">&middot;</span>
+                <span>Basic Linux server management</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Our Work -->
+      <section class="section" id="work">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-index">04 &middot; Our Work</p>
+            <h2 class="section-title">Projects by PixelNest.</h2>
+          </div>
+
+          <div class="work-grid">
+            <!-- StepShift: Clickable link -->
+            <a
+              class="work-card work-card-live reveal"
+              id="stepshift-link"
+              href="https://www.stepshift.site"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit StepShift habit tracking web app at www.stepshift.site"
+            >
+              <div class="work-preview" aria-hidden="true">
+                <svg viewBox="0 0 360 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="360" height="180" fill="#F7F7FB" />
+                  <rect x="28" y="26" width="304" height="128" rx="10" fill="#FFFFFF" stroke="#E4E4F0" stroke-width="1.2" />
+                  <rect x="48" y="46" width="112" height="12" rx="3" fill="#14142B" />
+                  <rect x="48" y="66" width="176" height="8" rx="3" fill="#9E9EB8" fill-opacity="0.45" />
+                  <rect x="48" y="94" width="76" height="38" rx="6" fill="#F4F1FF" stroke="#5B3DF5" stroke-width="1.2" />
+                  <rect x="60" y="106" width="36" height="6" rx="2" fill="#5B3DF5" />
+                  <rect x="60" y="117" width="52" height="5" rx="2" fill="#5B3DF5" fill-opacity="0.4" />
+                  <rect x="136" y="94" width="76" height="38" rx="6" fill="#F7F7FB" stroke="#E4E4F0" stroke-width="1.2" />
+                  <rect x="148" y="106" width="44" height="6" rx="2" fill="#14142B" fill-opacity="0.7" />
+                  <rect x="148" y="117" width="50" height="5" rx="2" fill="#9E9EB8" fill-opacity="0.45" />
+                  <rect x="224" y="94" width="88" height="38" rx="6" fill="#5B3DF5" />
+                  <rect x="238" y="109" width="60" height="7" rx="2" fill="#FFFFFF" fill-opacity="0.9" />
+                </svg>
+              </div>
+              <div class="work-body">
+                <p class="work-meta">Habit tracking web app &middot; Live</p>
+                <div class="work-heading-row">
+                  <h3 class="work-title">StepShift</h3>
+                  <span class="work-arrow" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="7" y1="17" x2="17" y2="7" />
+                      <polyline points="7 7 17 7 17 17" />
+                    </svg>
+                  </span>
+                </div>
+                <p class="work-desc">Habits, streaks, XP levels and achievements.</p>
+                <span class="work-action-label">www.stepshift.site</span>
+              </div>
+            </a>
+
+            <!-- Funtina: Marked "in development" -->
+            <article class="work-card work-card-wip reveal" style="--reveal-delay: 80ms" aria-label="Funtina gym website, in development">
+              <div class="work-preview" aria-hidden="true">
+                <svg viewBox="0 0 360 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="360" height="180" fill="#F7F7FB" />
+                  <rect x="28" y="26" width="304" height="128" rx="10" fill="#FFFFFF" stroke="#E4E4F0" stroke-width="1.2" stroke-dasharray="5 5" />
+                  <rect x="48" y="50" width="110" height="12" rx="3" fill="#14142B" fill-opacity="0.7" />
+                  <rect x="48" y="70" width="184" height="8" rx="3" fill="#9E9EB8" fill-opacity="0.4" />
+                  <rect x="48" y="96" width="124" height="34" rx="6" fill="#F4F1FF" />
+                  <rect x="184" y="96" width="124" height="34" rx="6" fill="#F7F7FB" />
+                </svg>
+              </div>
+              <div class="work-body">
+                <p class="work-meta work-meta-accent">Gym website &middot; In development</p>
+                <div class="work-heading-row">
+                  <h3 class="work-title">Funtina</h3>
+                </div>
+                <p class="work-desc">Gym website currently in development.</p>
+                <span class="work-status-text">Status: In development</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Packages -->
+      <section class="section section-tinted" id="packages">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-index">05 &middot; Website Packages</p>
+            <h2 class="section-title">Website packages built for your stage.</h2>
+          </div>
+
+          <div class="packages-grid">
+            <!-- BASIC -->
+            <article class="package-card reveal" style="--reveal-delay: 0ms">
+              <div class="package-head">
+                <p class="package-kicker">Basic</p>
+                <h3 class="package-name">Basic</h3>
+                <p class="package-price">&#8377;4,999</p>
+                <p class="package-summary">Individuals, portfolios, small businesses</p>
+              </div>
+              <ul class="package-features">
+                <li>Up to 3 pages</li>
+                <li>Responsive design</li>
+                <li>Basic WordPress setup</li>
+                <li>Contact form</li>
+                <li>Basic on-page SEO</li>
+                <li>2 revision rounds</li>
+                <li>5&ndash;7 working days</li>
+                <li>7 days support</li>
+              </ul>
+              <button type="button" class="btn btn-outline package-select-btn" data-package="Basic (₹4,999)">
+                Select Basic
+              </button>
+            </article>
+
+            <!-- STANDARD (Highlighted) -->
+            <article class="package-card package-card-featured reveal" style="--reveal-delay: 70ms" aria-label="Standard package, recommended">
+              <div class="package-head">
+                <p class="package-kicker package-kicker-accent">Recommended</p>
+                <h3 class="package-name">Standard</h3>
+                <p class="package-price">&#8377;9,999</p>
+                <p class="package-summary">Growing businesses</p>
+              </div>
+              <ul class="package-features">
+                <li>Up to 6 pages</li>
+                <li>Custom design</li>
+                <li>WordPress + Elementor</li>
+                <li>Responsive layouts</li>
+                <li>Contact forms + WhatsApp</li>
+                <li>Basic SEO</li>
+                <li>Speed optimization</li>
+                <li>3 revision rounds</li>
+                <li>7&ndash;12 working days</li>
+                <li>15 days support</li>
+              </ul>
+              <button type="button" class="btn btn-primary package-select-btn" data-package="Standard (₹9,999)">
+                Choose Standard
+              </button>
+            </article>
+
+            <!-- PREMIUM -->
+            <article class="package-card reveal" style="--reveal-delay: 140ms">
+              <div class="package-head">
+                <p class="package-kicker">Premium</p>
+                <h3 class="package-name">Premium</h3>
+                <p class="package-price">&#8377;19,999+</p>
+                <p class="package-summary">Advanced functionality</p>
+              </div>
+              <ul class="package-features">
+                <li>Up to 10 pages</li>
+                <li>Custom UI/UX design</li>
+                <li>Advanced WordPress</li>
+                <li>Custom features</li>
+                <li>API integration</li>
+                <li>Advanced forms, animations</li>
+                <li>Basic technical SEO</li>
+                <li>Performance optimization</li>
+                <li>4 revision rounds</li>
+                <li>15&ndash;25 working days</li>
+                <li>30 days support</li>
+              </ul>
+              <button type="button" class="btn btn-outline package-select-btn" data-package="Premium (₹19,999+)">
+                Select Premium
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Add-on Prices (Additional Services) -->
+      <section class="section" id="addons">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-index">06 &middot; Additional Services</p>
+            <h2 class="section-title">Add-on prices.</h2>
+          </div>
+
+          <div class="addons-table-wrap reveal">
+            <table class="addons-table">
+              <thead>
+                <tr>
+                  <th scope="col">Service</th>
+                  <th scope="col" class="col-price">Starting price</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="addon-name">Landing page</td>
+                  <td class="addon-price">&#8377;2,999</td>
+                </tr>
+                <tr>
+                  <td class="addon-name">Extra page</td>
+                  <td class="addon-price">&#8377;800&ndash;&#8377;1,500</td>
+                </tr>
+                <tr>
+                  <td class="addon-name">WordPress redesign</td>
+                  <td class="addon-price">&#8377;4,999</td>
+                </tr>
+                <tr>
+                  <td class="addon-name">WordPress bug fixing</td>
+                  <td class="addon-price">&#8377;500+</td>
+                </tr>
+                <tr>
+                  <td class="addon-name">E-commerce website</td>
+                  <td class="addon-price">&#8377;14,999+</td>
+                </tr>
+                <tr>
+                  <td class="addon-name">Website maintenance</td>
+                  <td class="addon-price">&#8377;999/month</td>
+                </tr>
+                <tr>
+                  <td class="addon-name">Custom web app or WordPress plugin</td>
+                  <td class="addon-price">Custom quote</td>
+                </tr>
+                <tr>
+                  <td class="addon-name">React, Next.js or Python projects</td>
+                  <td class="addon-price">Custom quote</td>
+                </tr>
+              </tbody>
+            </table>
+            <p class="addons-footnote">
+              Prices are starting prices. The final quote depends on design, content, integrations
+              and functionality.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Payment Terms and Support -->
+      <section class="section section-tinted" id="terms">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-index">07 &middot; Payment Terms &amp; Support</p>
+            <h2 class="section-title">Payment terms, inclusions and support.</h2>
+          </div>
+
+          <div class="terms-grid-three">
+            <article class="terms-block reveal" style="--reveal-delay: 0ms">
+              <h3 class="terms-heading">Payment Terms</h3>
+              <ul class="terms-list">
+                <li>50% advance before we start, 50% before final launch and handover.</li>
+                <li>Milestone payments can be arranged for larger projects.</li>
+                <li>Work begins once we receive the advance and required content.</li>
+                <li>We accept UPI, bank transfer and other agreed methods.</li>
+              </ul>
+            </article>
+
+            <article class="terms-block reveal" style="--reveal-delay: 70ms">
+              <h3 class="terms-heading">Not Included in Package Price</h3>
+              <ul class="terms-list">
+                <li>Domain and hosting (paid by the client)</li>
+                <li>Premium themes and plugins, if required</li>
+                <li>Extra pages or features</li>
+                <li>Major design changes outside the agreed scope</li>
+              </ul>
+            </article>
+
+            <article class="terms-block reveal" style="--reveal-delay: 140ms">
+              <h3 class="terms-heading">Support</h3>
+              <p class="terms-prose">
+                Post-launch support follows your package. Monthly or yearly maintenance plans
+                cover updates, backups and security monitoring. Additional development can be
+                arranged.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. Contact -->
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-index">08 &middot; Contact</p>
+            <h2 class="section-title">Let&rsquo;s build your website.</h2>
+            <p class="section-subtitle">
+              Message Mani or Harish directly on WhatsApp or email, or submit the form below to
+              open WhatsApp with your project details pre-filled.
+            </p>
+          </div>
+
+          <div class="contact-layout">
+            <div class="contact-people reveal">
+              <article class="contact-card">
+                <div class="contact-person-head">
+                  <h3 class="contact-name">Mani</h3>
+                  <p class="contact-details">+91 93856 34008 &middot; mkbalaji150@gmail.com</p>
+                </div>
+                <div class="contact-buttons">
+                  <a
+                    href="https://wa.me/919385634008"
+                    class="btn btn-primary contact-btn"
+                    id="mani-whatsapp"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Message Mani on WhatsApp at +91 93856 34008"
+                  >
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                    </svg>
+                    WhatsApp Mani
+                  </a>
+                  <a
+                    href="mailto:mkbalaji150@gmail.com"
+                    class="btn btn-outline contact-btn"
+                    id="mani-email"
+                    aria-label="Email Mani at mkbalaji150@gmail.com"
+                  >
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="2" y="4" width="20" height="16" rx="2" />
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                    </svg>
+                    Email Mani
+                  </a>
+                </div>
+              </article>
+
+              <article class="contact-card">
+                <div class="contact-person-head">
+                  <h3 class="contact-name">Harish</h3>
+                  <p class="contact-details">+91 63693 19087 &middot; harishmugunthann@gmail.com</p>
+                </div>
+                <div class="contact-buttons">
+                  <a
+                    href="https://wa.me/916369319087"
+                    class="btn btn-primary contact-btn"
+                    id="harish-whatsapp"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Message Harish on WhatsApp at +91 63693 19087"
+                  >
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                    </svg>
+                    WhatsApp Harish
+                  </a>
+                  <a
+                    href="mailto:harishmugunthann@gmail.com"
+                    class="btn btn-outline contact-btn"
+                    id="harish-email"
+                    aria-label="Email Harish at harishmugunthann@gmail.com"
+                  >
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="2" y="4" width="20" height="16" rx="2" />
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                    </svg>
+                    Email Harish
+                  </a>
+                </div>
+              </article>
+            </div>
+
+            <form class="inquiry-form reveal" style="--reveal-delay: 80ms" id="inquiry-form" novalidate>
+              <h3 class="form-title">Send a WhatsApp inquiry</h3>
+              <p class="form-note">
+                Submitting opens WhatsApp directly to your chosen developer with your brief ready
+                to send.
+              </p>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="client-name">Your name</label>
+                  <input
+                    type="text"
+                    id="client-name"
+                    name="name"
+                    placeholder="Enter your name"
+                    autocomplete="name"
+                    required
+                  />
+                </div>
+
+                <div class="form-field">
+                  <label for="client-phone">Your phone or email (optional)</label>
+                  <input
+                    type="text"
+                    id="client-phone"
+                    name="contact"
+                    placeholder="e.g. +91 98765 43210"
+                    autocomplete="tel"
+                  />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="package-choice">Package or service</label>
+                  <select id="package-choice" name="package">
+                    <option value="Basic (₹4,999)">Basic (&#8377;4,999)</option>
+                    <option value="Standard (₹9,999)" selected>Standard (&#8377;9,999) &mdash; Recommended</option>
+                    <option value="Premium (₹19,999+)">Premium (&#8377;19,999+)</option>
+                    <option value="Landing page (₹2,999)">Landing page (&#8377;2,999)</option>
+                    <option value="E-commerce website (₹14,999+)">E-commerce website (&#8377;14,999+)</option>
+                    <option value="Custom quote">Custom quote</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label for="recipient-choice">Send on WhatsApp to</label>
+                  <select id="recipient-choice" name="recipient">
+                    <option value="mani" selected>Mani (+91 93856 34008)</option>
+                    <option value="harish">Harish (+91 63693 19087)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="project-details">Project details</label>
+                <textarea
+                  id="project-details"
+                  name="details"
+                  rows="3"
+                  placeholder="Tell us about your website requirements, pages, or timeline."
+                  required
+                ></textarea>
+              </div>
+
+              <p class="form-error" id="form-error" role="alert" hidden></p>
+
+              <div class="form-submit-row">
+                <button type="submit" class="btn btn-primary">Continue to WhatsApp</button>
+              </div>
+
+              <div class="form-result" id="form-result" aria-live="polite" hidden>
+                <p class="form-result-label" id="form-result-label">Opening WhatsApp with your message</p>
+                <p class="form-result-preview" id="form-result-preview"></p>
+                <div class="form-result-actions">
+                  <a
+                    href="#"
+                    class="btn btn-primary"
+                    id="draft-whatsapp-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Open WhatsApp
+                  </a>
+                  <a href="#" class="btn btn-outline" id="draft-email-link">
+                    Send via Email
+                  </a>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a href="#hero" class="footer-brand">PixelNest</a>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#work">Our Work</a>
+          <a href="#packages">Packages</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <p class="footer-copy">&copy; <span id="footer-year">2026</span> PixelNest &middot; Full Stack Web Development</p>
+      </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
